@@ -1,0 +1,12 @@
+primary_inr_pairs:
+  - USDINR
+  - EURINR
+  - GBPINR
+  - JPYINR
+secondary_g10_pairs:
+  - EURUSD
+  - GBPUSD
+  - USDJPY
+  - AUDUSD
+  - USDCAD
+  - USDCHF

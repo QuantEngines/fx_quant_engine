@@ -1,0 +1,5 @@
+output:
+  include_dashboard_payload: true
+  include_trader_summary: true
+  precision: 4
+  engine_name: options_quant_engine
