@@ -25,7 +25,7 @@ dev = [
 ]
 
 [tool.setuptools.packages.find]
-where = ["."]
+where = ["src"]
 include = ["fx_quant_engine*"]
 
 [tool.pytest.ini_options]

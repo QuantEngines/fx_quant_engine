@@ -34,17 +34,17 @@ Secondary G10 pairs:
 
 ## Repository Structure
 
-- fx_quant_engine/ingestion: adapters + fallback router
-- fx_quant_engine/preprocessing: data cleaning/alignment
-- fx_quant_engine/features: registry + modular feature pipeline
-- fx_quant_engine/regime: explainable regime detection
-- fx_quant_engine/models: model scoring and extension points
-- fx_quant_engine/signals: directional/RV signal + confidence engine
-- fx_quant_engine/risk: risk overlays and action mapping
-- fx_quant_engine/evaluation: signal quality diagnostics
-- fx_quant_engine/backtest: no-lookahead pair/portfolio simulation
-- fx_quant_engine/outputs: machine-readable + trader-readable payloads
-- fx_quant_engine/integration: cross-engine score exports
+- src/fx_quant_engine/ingestion: adapters + fallback router
+- src/fx_quant_engine/preprocessing: data cleaning/alignment
+- src/fx_quant_engine/features: registry + modular feature pipeline
+- src/fx_quant_engine/regime: explainable regime detection
+- src/fx_quant_engine/models: model scoring and extension points
+- src/fx_quant_engine/signals: directional/RV signal + confidence engine
+- src/fx_quant_engine/risk: risk overlays and action mapping
+- src/fx_quant_engine/evaluation: signal quality diagnostics
+- src/fx_quant_engine/backtest: no-lookahead pair/portfolio simulation
+- src/fx_quant_engine/outputs: machine-readable + trader-readable payloads
+- src/fx_quant_engine/integration: cross-engine score exports
 - config: YAML-driven behavior
 - scripts: runnable examples
 - tests: unit tests

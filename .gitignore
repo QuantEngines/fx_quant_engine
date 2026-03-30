@@ -25,7 +25,6 @@ dist/
 
 # Local run artifacts
 examples/runs/
-options_quant_engine/examples/runs/
 
 # IDE
 .vscode/
